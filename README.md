@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2a44,100:14b8a6&height=160&section=header&text=Eneko%20Ostolozaga&fontSize=36&fontColor=ffffff&fontAlignY=35&desc=Junior%20AI%20Business%20Partner%20%40%20%C3%93ptima%20Grupo%20%C2%B7%20Data%20Analyst%20%C2%B7%20Data%20Science&descSize=14&descAlignY=60" alt="Eneko Ostolozaga — Data Analyst Jr. · Business Analyst" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2a44,100:14b8a6&height=160&section=header&text=Eneko%20Ostolozaga&fontSize=36&fontColor=ffffff&fontAlignY=35&desc=Junior%20AI%20Business%20Partner%20%40%20OPTIMA%20Facility%20%C2%B7%20Data%20Science%20%26%20GenAI&descSize=14&descAlignY=60" alt="Eneko Ostolozaga — Junior AI Business Partner @ OPTIMA Facility" width="100%"/>
 </p>
 
 <p align="center">
@@ -8,13 +8,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=14B8A6&center=true&vCenter=true&width=520&lines=From+data+to+business+decisions;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+ML;Recommendations+%2B+local+LLM+(Ollama);%E2%99%9F%EF%B8%8F+National+Chess+Instructor+(FEDA)" alt="From data to business decisions"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=14B8A6&center=true&vCenter=true&width=520&lines=From+data+to+business+decisions;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+ML;Recommendations+%2B+local+LLM+(Ollama);Advanced+Generative+AI+master%27s+%C2%B7+The+Bridge" alt="From data to business decisions"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/eneko-ostolozaga-data-science/"><img src="https://img.shields.io/badge/LinkedIn-Eneko%20Ostolozaga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Bizkaia-Spain-14b8a6?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bizkaia, Spain"/>
-  <img src="https://img.shields.io/badge/Open%20to%20work-Junior%20Data%20%2F%20BA-0f2a44?style=for-the-badge" alt="Open to work"/>
 </p>
 
 ---
@@ -25,15 +24,12 @@
   <img width="220" src="https://media.giphy.com/media/3o6Ygfw40tlnPhX87m/giphy.gif" alt="Animated scatter plot"/>
 </p>
 
-I connect **data and business**. After **seven years at an SME with €2 million in revenue** — sales KPIs, margins, profitability by customer, and supplier negotiations — and a stint at **Deloitte** (SAP CRM and IS-U), I completed the **Data Science and Generative AI Bootcamp (490 hours)** at BBK Bootcamps powered by The Bridge.
+I connect **data and business**. I work as **Junior AI Business Partner at OPTIMA Facility (Óptima Grupo)** in Bilbao, and I am completing the **Advanced Generative AI master's** at The Bridge.
 
-I am looking for **junior Data Analyst, Data Scientist, or Business Analyst** roles where I can connect data with strategy.
-
-- 📈 I calculated true profitability by customer to design volume rebates → **+20% revenue** (a portfolio of 200+ customers).
 - 🤖 End-to-end MVP of a **recommendation system** (SVD, Gradient Boosting) with a **chatbot on a local LLM (Ollama)**, for a challenge proposed by **Inetum**.
-- ♟️ Federation-rated chess player since age 9 and **National Chess Instructor (FEDA)**: reading patterns and deciding with judgment under pressure.
+- ♟️ Federation-rated chess player since age 9: reading patterns and deciding with judgment under pressure.
 
-> 🇬🇧 *Junior Data Analyst / Business Analyst with a business background (SME operations, Deloitte) and a 490-hour Data Science & GenAI bootcamp. I turn data into business decisions.*
+> 🇬🇧 *Junior AI Business Partner at OPTIMA Facility (Óptima Grupo). Advanced Generative AI master's at The Bridge. I turn data into business decisions.*
 
 ---
 
@@ -61,7 +57,7 @@ I am looking for **junior Data Analyst, Data Scientist, or Business Analyst** ro
 |---|---|
 | **Analysis** | Python, Pandas, NumPy, SQL, regex, descriptive and inferential statistics |
 | **Machine Learning** | scikit-learn, Gradient Boosting, SVD, recommendation systems, decision trees, SVM, KNN, PCA, NLP |
-| **Generative AI** | Ollama (local LLM), LLM API integration, chatbots with conversational memory |
+| **Generative AI** | Ollama (local LLM), LLM API integration, chatbots with conversational memory. RAG, LangChain/LangGraph and AI agents as part of the Advanced Generative AI master's |
 | **Visualization** | Power BI, Matplotlib, Seaborn |
 | **Data** | SQL / NoSQL, APIs, web scraping, JSON, CSV |
 | **Deployment** | Docker, Flask, AWS (EC2), Git / GitHub, Jupyter, Agile |
@@ -98,6 +94,7 @@ I am looking for **junior Data Analyst, Data Scientist, or Business Analyst** ro
 
 ## 🎓 Education and certifications
 
+- **Advanced Generative AI Master's** — The Bridge · in progress (2026–2027)
 - **Data Science and Generative AI Bootcamp (490 hours)** — BBK Bootcamps powered by The Bridge · 2026
 - **Big Data Professional (BDPC)** — Certiprof · 2026
 - **Higher-Level Vocational Training in Administration and Finance** — I.E.S. Kantauri · 2013–2015
